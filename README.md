@@ -21,7 +21,17 @@ WASD + Mouse (or arrow keys + spacebar for shoot)
 
 "E" to respawn or using objects (opening doors, etc).
 
-## Installation (Terminal / CMD / Powershell)
+## Downloads
+
+Windows: download & install [TracDoom-Windows.msix](https://github.com/Trac-Systems/trac-doom/releases/download/0.1.0/TracDoom-Windows.msix)
+
+Mac: download, unzip and run [TracDoom-Apple-Silicon.zip](https://github.com/Trac-Systems/trac-doom/releases/download/0.1.0/TracDoom-Apple-Silicon.zip)
+
+Linux: download, unzip and run [TracDoom-Linux-AppImage.zip](https://github.com/Trac-Systems/trac-doom/releases/download/0.1.0/TracDoom-Linux-AppImage.zip) (requires FUSE, tested on Ubuntu 24)
+
+If installation doesn't work for you, you can still install manually below.
+
+## Manual Installation (Terminal / CMD / Powershell)
 
 Node.js 22+ required:
 
